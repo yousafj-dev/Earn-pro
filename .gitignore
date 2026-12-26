@@ -13,3 +13,13 @@ ios/Flutter/.last_build_id
 # Firebase configuration may contain project identifiers; keep local generated config out of source if desired.
 # Do not commit service-account JSON or private credentials.
 **/*service-account*.json
+
+# Security hygiene (26 Dec 2026) — secrets kabhi commit nahi
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+key.properties
+android/local.properties
+**/*service-account*.json
